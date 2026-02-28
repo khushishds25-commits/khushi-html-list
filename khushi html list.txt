@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists and Links Example</title>
+</head>
+<body>
+
+    <h1>HTML Lists and Links Demo</h1>
+
+    <!-- Ordered List -->
+    <h2>Ordered List</h2>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <!-- Unordered List -->
+    <h2>Unordered List</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Cherry</li>
+    </ul>
+
+    <!-- Internal Link -->
+    <h2>Internal Link</h2>
+    <p>
+        Go to the <a href="#contact">Contact Section</a> below.
+    </p>
+
+    <!-- External Link -->
+    <h2>External Link</h2>
+    <p>
+        Visit <a href="https://www.example.com" target="_blank">Example Website</a>.
+    </p>
+
+    <!-- Email Link -->
+    <h2>Email Link</h2>
+    <p>
+        Send us an email: <a href="mailto:info@example.com">info@example.com</a>
+    </p>
+
+    <!-- Contact Section for Internal Link -->
+    <h2 id="contact">Contact Section</h2>
+    <p>This is the contact section you navigated to using the internal link.</p>
+
+</body>
+</html>
